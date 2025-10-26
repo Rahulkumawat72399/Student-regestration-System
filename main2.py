@@ -10,6 +10,8 @@ from reportlab.lib.pagesizes import letter
 from reportlab.pdfgen import canvas
 from reportlab.lib.utils import ImageReader
 
+
+
 # --- Page Config ---
 st.set_page_config(page_title="Student Portal", layout="wide")
 
