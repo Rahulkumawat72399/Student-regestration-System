@@ -9,6 +9,8 @@ from io import BytesIO
 from reportlab.lib.pagesizes import letter
 from reportlab.pdfgen import canvas
 from reportlab.lib.utils import ImageReader
+from reportlab.lib.pagesizes import letter
+from reportlab.pdfgen import canvas
 
 
 
@@ -614,3 +616,4 @@ if st.session_state.logged_in and st.session_state.user_data:
     dashboard(st.session_state.user_data)
 else:
     login_register()
+
